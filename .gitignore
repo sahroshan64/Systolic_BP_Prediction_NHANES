@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and tools
+.vscode/
+.idea/
+
+#data files
+data/
+
+#ipynb files
+01_checkpoints/
