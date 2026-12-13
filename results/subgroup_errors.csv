@@ -1,0 +1,12 @@
+group,level,n,RMSE,MAE,mean_residual,SD of actual BP
+Age band,18-39,353,10.544,7.845,-0.361,11.888
+Age band,40-59,340,15.328,11.96,-1.938,15.987
+Age band,60+,531,18.391,14.176,0.103,19.127
+Race/ethnicity,Mexican American,104,12.583,10.055,-0.66,15.729
+Race/ethnicity,Non-Hispanic Asian,80,14.434,10.775,-0.56,17.523
+Race/ethnicity,Non-Hispanic Black,146,16.446,12.13,1.804,19.682
+Race/ethnicity,Non-Hispanic White,687,15.62,11.686,-1.107,17.488
+Race/ethnicity,Other Hispanic,128,15.96,12.466,-1.545,18.43
+Race/ethnicity,Other/Multiracial,79,18.1,13.425,0.979,18.901
+Sex,Female,685,15.986,11.861,-0.571,18.961
+Sex,Male,539,15.148,11.574,-0.632,16.076

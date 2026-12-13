@@ -1,0 +1,9 @@
+model,features,RMSE,RMSE SD,MAE,R2
+Ridge,all features,16.094,0.31,12.068,0.2
+Ridge,RFE (33 columns),16.092,0.312,12.063,0.2
+SVR (RBF),all features,16.479,0.272,12.11,0.161
+SVR (RBF),RFE (33 columns),16.323,0.249,11.997,0.177
+Random Forest,all features,15.985,0.27,11.948,0.21
+Random Forest,RFE (33 columns),16.037,0.241,11.951,0.205
+Gradient Boosting (HGB),all features,16.177,0.244,12.039,0.191
+Gradient Boosting (HGB),RFE (33 columns),16.248,0.22,12.101,0.184

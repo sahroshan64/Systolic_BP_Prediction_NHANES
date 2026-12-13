@@ -1,0 +1,33 @@
+{
+  "chosen_model": "Gradient Boosting (HGB)",
+  "selection_rule": "lowest mean 5-fold CV RMSE after tuning (training set only)",
+  "cv_rmse": {
+    "Gradient Boosting (HGB)": 15.817,
+    "Random Forest": 15.858,
+    "SVR (RBF)": 16.024,
+    "Ridge": 16.069
+  },
+  "params": {
+    "Ridge": {
+      "model__alpha": 100.0
+    },
+    "SVR (RBF)": {
+      "model__C": 100,
+      "model__epsilon": 4,
+      "model__gamma": 0.003
+    },
+    "Random Forest": {
+      "model__n_estimators": 200,
+      "model__min_samples_leaf": 5,
+      "model__max_features": 0.5,
+      "model__max_depth": 20
+    },
+    "Gradient Boosting (HGB)": {
+      "model__l2_regularization": 0.0,
+      "model__learning_rate": 0.03,
+      "model__max_iter": 300,
+      "model__max_leaf_nodes": 7,
+      "model__min_samples_leaf": 50
+    }
+  }
+}

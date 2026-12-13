@@ -1,0 +1,5 @@
+,Gradient Boosting (HGB) (test),Baseline (test)
+within ±5 mmHg (%),30.4,22.9
+within ±10 mmHg (%),54.6,43.5
+within ±15 mmHg (%),71.5,62.8
+MAPE (%),9.7,11.5

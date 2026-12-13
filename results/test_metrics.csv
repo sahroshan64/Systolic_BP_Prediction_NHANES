@@ -1,0 +1,4 @@
+,CV RMSE (train),RMSE,MAE,R2
+Gradient Boosting (HGB) (test),15.817,15.622,11.734,0.233
+Baseline (test),,17.846,13.903,-0.001
+"Gradient Boosting (HGB) (test, survey-weighted)",,14.673,11.042,0.276

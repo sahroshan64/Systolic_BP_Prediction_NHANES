@@ -1,0 +1,6 @@
+step,rows,dropped
+All participants (DEMO_L),11933,0
+Adults (18+),8153,3780
+Adults with at least 1 systolic reading,6123,2030
+Adults with at least 2 systolic readings,6117,6
+After merging the other 10 files,6117,0

@@ -1,0 +1,54 @@
+feature,rank,selected
+RIDAGEYR,1,True
+INDFMPIR,1,True
+DMDEDUC2,1,True
+BMXWT,1,True
+BMXBMI,1,True
+BMXWAIST,1,True
+BMXHIP,1,True
+WAIST_HT_RATIO,1,True
+TC_HDL_RATIO,1,True
+LBXGH,1,True
+LBXTC,1,True
+LBDHDD,1,True
+missingindicator_BMXHT,1,True
+missingindicator_BMXBMI,1,True
+missingindicator_DMDEDUC2,1,True
+missingindicator_INDFMPIR,1,True
+missingindicator_TC_HDL_RATIO,1,True
+missingindicator_LBDHDD,1,True
+missingindicator_PAD680,1,True
+missingindicator_WAIST_HT_RATIO,1,True
+missingindicator_BMXWAIST,1,True
+missingindicator_BMXHIP,1,True
+SMOKING_STATUS_Former,1,True
+RIDRETH3_Other Hispanic,1,True
+RIAGENDR_Male,1,True
+RIDRETH3_Mexican American,1,True
+RIDRETH3_Non-Hispanic Black,1,True
+RIDRETH3_Non-Hispanic White,1,True
+missingindicator_DRINKS_PER_WEEK,1,True
+missingindicator_MOD_MIN_WEEK,1,True
+RIAGENDR_Female,1,True
+DRINKS_PER_WEEK,1,True
+DIABETES_STATUS_Yes,1,True
+SMOKING_STATUS_Never,2,False
+BMXARMC,3,False
+missingindicator_BMXWT,4,False
+PAD680,5,False
+missingindicator_LBXGH,6,False
+missingindicator_NON_HDL,7,False
+RIDRETH3_Other/Multiracial,8,False
+DIABETES_STATUS_No,9,False
+DIABETES_STATUS_Borderline,10,False
+missingindicator_BMXARMC,11,False
+missingindicator_LBXTC,12,False
+VIG_MIN_WEEK,13,False
+MOD_MIN_WEEK,14,False
+SMOKING_STATUS_Current,15,False
+missingindicator_SLEEP_AVG,16,False
+RIDRETH3_Non-Hispanic Asian,17,False
+BMXHT,18,False
+SLEEP_AVG,19,False
+NON_HDL,20,False
+missingindicator_VIG_MIN_WEEK,21,False
